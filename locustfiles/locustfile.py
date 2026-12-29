@@ -1,6 +1,7 @@
 
 import random
 import string
+from locustfiles.login_api import LoginAPI
 
 from locust import HttpUser, task, between
 
@@ -10,6 +11,9 @@ class EcommerceUser(HttpUser):
     wait_time = between(1, 3)
 
     def on_start(self):
+        self.login_api = LoginAPI(self)
+
+        self.token = self.login_api.login()
 
         # Generate random user data
         self.username = (
