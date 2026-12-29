@@ -1,0 +1,4 @@
+Open the terminal from your project root
+locust -f locustfiles/locustfile.py --host https://jsonplaceholder.typicode.com
+
+Locust Web Dashboard – localhost:8089
