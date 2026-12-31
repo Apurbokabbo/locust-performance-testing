@@ -5,13 +5,13 @@ from faker import Faker
 class helper:
 
     @staticmethod
-    def generate_random_first_name(length=8):
+    def generate_random_first_name():
         fake = Faker()
         first_name = fake.name()
         return first_name
 
     @staticmethod
-    def generate_random_last_name(length=8):
+    def generate_random_last_name():
         fake = Faker()
         last_name = fake.name()
         return last_name
